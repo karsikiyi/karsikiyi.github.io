@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 94" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="89" cy="85" rx="62" ry="4" fill="#efabb0" opacity=".55"/>
+  <g stroke="#532733" stroke-width="2.3">
+    <!-- The two hearts share a hand. -->
+    <path d="M60 67Q54 77 46 82l-7-2m29-12q3 10-2 16h-7m56-15q-2 9 2 15h6m2-15q3 9 12 12l6-3" stroke-width="3"/>
+    <path d="M37 51Q23 58 22 44m120 12q14 5 14-9m-74 9q8 21 19 3"/>
+    <path fill="#ff6066" d="M69 74C44 65 16 48 24 27 30 11 49 11 58 22 63 3 85 2 93 17c11 20-9 49-19 57q-2 2-5 0Z"/>
+    <path fill="#ee3f54" stroke="none" d="M34 53C55 70 74 72 92 37q-3 17-19 36-2 2-5-.1Q47 65 34 53Z"/>
+    <path stroke="#ffb3a7" stroke-width="4" d="M31 32q1-7 8-9m30-5q3-4 9-4"/>
+    <g transform="rotate(-10 63 42)">
+      <g fill="#ff364c" stroke="none">
+        <ellipse cx="46" cy="47" rx="6.5" ry="3.6"/>
+        <ellipse cx="80" cy="47" rx="6.5" ry="3.6"/>
+      </g>
+      <path d="M47 40q3-7 7 0m18 0q3-7 7 0m-20 5q5 7 10 0" stroke-width="2.6"/>
+    </g>
+    <path fill="#fff6ef" d="M110 76c-9-8-25-28-18-43 6-13 22-12 28 1 10-11 26-5 28 8 3 17-18 29-34 35q-2 1-4-1Z"/>
+    <path fill="#ffd6cc" stroke="none" d="M95 53q14 27 50-2-6 16-32 25-3 1-18-23Z"/>
+    <g transform="rotate(9 118 51)">
+      <g fill="#ffaaa5" stroke="none">
+        <ellipse cx="103" cy="55" rx="5.2" ry="3"/>
+        <ellipse cx="131" cy="55" rx="5.2" ry="3"/>
+      </g>
+      <path d="M104 48q3 6 6 0m14 0q3 6 6 0m-17 6q4 6 8 0"/>
+    </g>
+  </g>
+  <path d="M114 18c-4-1-12-4-11-9 1-5 6-5 9-2 1-5 8-6 9-1 1 4-4 10-7 12Zm32 2q-5-7-1-9 3-1 4 2 4-2 5 1 0 4-8 6Z" fill="#ee5264"/>
+  <path d="m17 17-6-7m3 15-9-2m151 12 6-6m-2 12 9-1" stroke="#e86861" stroke-width="2.8"/>
+  <path d="M14 58q1 8 7 8-6 1-7 8-1-7-7-8 6 0 7-8Zm144 2q1 7 7 7-6 1-7 7-1-6-7-7 6 0 7-7Z" fill="#fff"/>
+</svg>
